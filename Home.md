@@ -61,3 +61,7 @@ Table of Content3
 7.Other Notes9
 
 ##1. Introduction
+
+Incremental Game adalah sebuah casual game dimana player diharuskan mentap-tap atau menclick untuk mendapatkan coin.
+
+#1.1 Purpose & Objective
