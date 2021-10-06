@@ -1,11 +1,13 @@
 ### Technical Design Document
 ### [Incremental Game]
 
+
 ### Content version history
 | Time      | Version |  Author  |  Changes  |
 | ----------- | ----------- | ----------- | ----------- |
 | 09-09-2021      | 0.0      |  Yosua  |  Initial Document  |
 | 30-09-2021   | 0.1        |  Yosua  |  Penambahan fitur : save/load in local and save/load in cloud with firebase  |
+
 
 ### Table of Content
 Template Version history1
@@ -60,8 +62,37 @@ Table of Content3
 
 7.Other Notes9
 
+
+
 ##1. Introduction
 
 Incremental Game adalah sebuah casual game dimana player diharuskan mentap-tap atau menclick untuk mendapatkan coin.
 
 #1.1 Purpose & Objective
+
+Incremental Game ini ditargetkan untuk Player casual terutama orang yang ingin mengisi waktu luang di sela-sela aktifitas berat para Player walaupun sedikit untuk menghibur diri.
+Target utama dari game ini adalah mendapatkan coin sebanyak banyaknya. Pemain hanya mentap-taping pada layar dengan tap area yang telah disediakan untuk mengupgrade resource coin yang lebih banyak lagi, juga mendapat coin dalam keadaan idle,dan akan mendapat beberapa achievement.
+
+#1.2 Project Scope
+Pada game ini akan diimplementasikan fitur-fitur seperti berikut:
+• Dapat men-tap dimanapun untuk mendapatkan coin
+• Resource yang dapat diunlock untuk mendapatkan coin yang lebih banyak
+• Adanya Auto collect coin
+• Save/Load secara Local
+• Save/Load secara Cloud
+
+
+##2 Technical Overview
+
+#2.1 Target System Requirements
+
+Platform/OS: Android 4.1 API level 16
+
+RAM: 512MB
+
+#2.2 Tools Used
+
+| Users     | Tool |  Use  |
+| ----------- | ----------- | ----------- |
+| Prog      | Unity     |  Ver 2018.3.3f1  |
+|    |         |   |
