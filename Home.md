@@ -1,15 +1,15 @@
-### Technical Design Document
-### [Incremental Game]
+# Technical Design Document
+# [Incremental Game]
 
 
-### Content version history
+# Content version history
 | Time      | Version |  Author  |  Changes  |
 | ----------- | ----------- | ----------- | ----------- |
 | 09-09-2021      | 0.0      |  Yosua  |  Initial Document  |
 | 30-09-2021   | 0.1        |  Yosua  |  Penambahan fitur : save/load in local and save/load in cloud with firebase  |
 
 
-### Table of Content
+# Table of Content
 Template Version history1
 
 Content version history2
@@ -64,16 +64,16 @@ Table of Content3
 
 
 
-##1. Introduction
+## 1. Introduction
 
 Incremental Game adalah sebuah casual game dimana player diharuskan mentap-tap atau menclick untuk mendapatkan coin.
 
-#1.1 Purpose & Objective
+### 1.1 Purpose & Objective
 
 Incremental Game ini ditargetkan untuk Player casual terutama orang yang ingin mengisi waktu luang di sela-sela aktifitas berat para Player walaupun sedikit untuk menghibur diri.
 Target utama dari game ini adalah mendapatkan coin sebanyak banyaknya. Pemain hanya mentap-taping pada layar dengan tap area yang telah disediakan untuk mengupgrade resource coin yang lebih banyak lagi, juga mendapat coin dalam keadaan idle,dan akan mendapat beberapa achievement.
 
-#1.2 Project Scope
+### 1.2 Project Scope
 Pada game ini akan diimplementasikan fitur-fitur seperti berikut:
 • Dapat men-tap dimanapun untuk mendapatkan coin
 • Resource yang dapat diunlock untuk mendapatkan coin yang lebih banyak
@@ -82,42 +82,42 @@ Pada game ini akan diimplementasikan fitur-fitur seperti berikut:
 • Save/Load secara Cloud
 
 
-##2 Technical Overview
+## 2 Technical Overview
 
-#2.1 Target System Requirements
+### 2.1 Target System Requirements
 
 Platform/OS: Android 4.1 API level 16
 
 RAM: 512MB
 
-#2.2 Tools Used
+### 2.2 Tools Used
 
 | Users     | Tool |  Use  |
 | ----------- | ----------- | ----------- |
 | Prog      | Unity     |  Ver 2018.3.3f1  |
 |    |         |   |
 
-#2.3 Engines & Middleware
+### 2.3 Engines & Middleware
 
 Incremental Game akan dibuat menggunakan Unity2D game engine.
 
-#2.4 File Format
+### 2.4 File Format
 |      |  |    |
 | ----------- | ----------- | ----------- |
 | Assets      |   .png     |  Image used in game  |
 |  Code script  |  .cs       |  Game Script  |
 
 
-#2.5	Technical Code
+### 2.5	Technical Code
 2.5.1	Technical specification
 |      |  |    
 | ----------- | ----------- |
 | Platform: | Android Mobile |
 | Programming language:      | C#  |
 
-##3 Technical Feature
+## 3 Technical Feature
 
-#3.1 Tap To Collect Gold
+### 3.1 Tap To Collect Gold
 
 Player dapat men-tap icon coin pada layar untuk mendapatkan gold. Jumlah gold yang didapatkan ketika men-tap adalah total output dari resource yang sudah di unlock. 
 
@@ -129,7 +129,7 @@ Membuat sebuah game object yaitu tap area yang melingkupi seluruh area agar play
 
 Dengan menggunakan tap area yang melingkupi seluruh area player dapat men-tap seluruh daerah dimana saja agar pemain lebih flexible dalam mendapatkan coin (tidak harus men-tap gambar coin saja).
 
-#3.2 Resources Coins
+### 3.2 Resources Coins
 
 Player dapat mengupgrade level resources dan mendapatkan coin yang lebih banyak 
 
@@ -141,7 +141,7 @@ Membuat beberapa game object untuk resource beserta levelnya dan menambah bebera
 
 Dengan menggunakan unlock resource player akan mendapatkan banyak gold tambahan saat mereka men-tap taping
 
-#3.3 Auto Collect Coins
+### 3.3 Auto Collect Coins
 
 Player mendapatkan coin walau tidak melakukan tapingan atau bersifat idle
 
@@ -153,17 +153,17 @@ Membuat script yang berfungsi menambahkan coin yang didapatkan tanpa melakukan t
 
 Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game jika player sudah lelah men-taping layar handphone mereka dan mendapatkan passive income coin
 
-##4 Technical Design
+## 4 Technical Design
 
-#4.1 Class Diagram
+### 4.1 Class Diagram
 
-#4.2 Activity Diagram
+### 4.2 Activity Diagram
 
 ![Activity Diagram](https://user-images.githubusercontent.com/90274542/136317938-bc5c5b2d-1e3d-4632-9f61-688814cda122.png)
 
-##5 Administrative Data
+## 5 Administrative Data
 
-#5.1 Server
+### 5.1 Server
 |  Item   | Value |  Note  |
 | ----------- | ----------- | ----------- |
 | Host IP      |        |    |
@@ -171,7 +171,7 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 |  Username  |         |    |
 |  Password  |         |    |
 
-#5.2 Database
+### 5.2 Database
 |  Item   | Value |  Note  |
 | ----------- | ----------- | ----------- |
 | Host IP      |        |    |
@@ -181,7 +181,7 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 |  DB username  |         |    |
 |  DB password  |         |    |
 
-#5.3 Other
+### 5.3 Other
 |  Item   | Value |  Note  |
 | ----------- | ----------- | ----------- |
 | Google store account      |        |    |
@@ -191,7 +191,7 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 
 ##6 Reusable Codes
 
-#6.1 Modul A
+###6.1 Modul A
 
 6.1.1 Description
 
