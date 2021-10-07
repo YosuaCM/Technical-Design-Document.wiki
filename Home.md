@@ -157,6 +157,8 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 
 ### 4.1 Class Diagram
 
+![Class Diagram](https://user-images.githubusercontent.com/90274542/136390551-99082de1-391b-4ffd-bc57-970d27233558.png)
+
 ### 4.2 Activity Diagram
 
 ![Activity Diagram](https://user-images.githubusercontent.com/90274542/136317938-bc5c5b2d-1e3d-4632-9f61-688814cda122.png)
@@ -188,13 +190,3 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 |  Apple developer id  |         |    |
 |  Username  |         |    |
 |  Password  |         |    |
-
-## 6 Reusable Codes
-
-### 6.1 Modul A
-
-6.1.1 Description
-
-6.1.2 How to Use
-
-## 7 Other Notes
