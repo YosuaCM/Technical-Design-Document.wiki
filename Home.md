@@ -189,12 +189,12 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 |  Username  |         |    |
 |  Password  |         |    |
 
-##6 Reusable Codes
+## 6 Reusable Codes
 
-###6.1 Modul A
+### 6.1 Modul A
 
 6.1.1 Description
 
 6.1.2 How to Use
 
-##7 Other Notes
+## 7 Other Notes
