@@ -96,3 +96,105 @@ RAM: 512MB
 | ----------- | ----------- | ----------- |
 | Prog      | Unity     |  Ver 2018.3.3f1  |
 |    |         |   |
+
+#2.3 Engines & Middleware
+
+Incremental Game akan dibuat menggunakan Unity2D game engine.
+
+#2.4 File Format
+|      |  |    |
+| ----------- | ----------- | ----------- |
+| Assets      |   .png     |  Image used in game  |
+|  Code script  |  .cs       |  Game Script  |
+
+
+#2.5	Technical Code
+2.5.1	Technical specification
+|      |  |    
+| ----------- | ----------- |
+| Platform: | Android Mobile |
+| Programming language:      | C#  |
+
+##3 Technical Feature
+
+#3.1 Tap To Collect Gold
+
+Player dapat men-tap icon coin pada layar untuk mendapatkan gold. Jumlah gold yang didapatkan ketika men-tap adalah total output dari resource yang sudah di unlock. 
+
+3.1.1 Implementation 1 – make tap area
+
+Membuat sebuah game object yaitu tap area yang melingkupi seluruh area agar player dapat mentap untuk mendapatkan gold
+
+3.1.2 Selected Implementation
+
+Dengan menggunakan tap area yang melingkupi seluruh area player dapat men-tap seluruh daerah dimana saja agar pemain lebih flexible dalam mendapatkan coin (tidak harus men-tap gambar coin saja).
+
+#3.2 Resources Coins
+
+Player dapat mengupgrade level resources dan mendapatkan coin yang lebih banyak 
+
+3.2.1 Implementation 1 – make resource level and total gold we got
+
+Membuat beberapa game object untuk resource beserta levelnya dan menambah beberapa script untuk gold yang didapatkan akan ditambah dengan gold awal ketika unlock resource
+
+3.2.2	Selected Implementation
+
+Dengan menggunakan unlock resource player akan mendapatkan banyak gold tambahan saat mereka men-tap taping
+
+#3.3 Auto Collect Coins
+
+Player mendapatkan coin walau tidak melakukan tapingan atau bersifat idle
+
+3.3.1	Implementation 1 – Script Auto Collect
+
+Membuat script yang berfungsi menambahkan coin yang didapatkan tanpa melakukan taping dengan menambahkan idle coin dengan total coin.
+
+3.3.2	Selected Implementation
+
+Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game jika player sudah lelah men-taping layar handphone mereka dan mendapatkan passive income coin
+
+##4 Technical Design
+
+#4.1 Class Diagram
+
+#4.2 Activity Diagram
+
+![Activity Diagram](https://user-images.githubusercontent.com/90274542/136317938-bc5c5b2d-1e3d-4632-9f61-688814cda122.png)
+
+##5 Administrative Data
+
+#5.1 Server
+|  Item   | Value |  Note  |
+| ----------- | ----------- | ----------- |
+| Host IP      |        |    |
+|  Domain name  |         |    |
+|  Username  |         |    |
+|  Password  |         |    |
+
+#5.2 Database
+|  Item   | Value |  Note  |
+| ----------- | ----------- | ----------- |
+| Host IP      |        |    |
+|  Domain name  |         |    |
+|  Server username  |         |    |
+|  Sserver password  |         |    |
+|  DB username  |         |    |
+|  DB password  |         |    |
+
+#5.3 Other
+|  Item   | Value |  Note  |
+| ----------- | ----------- | ----------- |
+| Google store account      |        |    |
+|  Apple developer id  |         |    |
+|  Username  |         |    |
+|  Password  |         |    |
+
+##6 Reusable Codes
+
+#6.1 Modul A
+
+6.1.1 Description
+
+6.1.2 How to Use
+
+##7 Other Notes
