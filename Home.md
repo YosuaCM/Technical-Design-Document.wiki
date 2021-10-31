@@ -113,7 +113,6 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 ![Activity Diagram](https://user-images.githubusercontent.com/90274542/136317938-bc5c5b2d-1e3d-4632-9f61-688814cda122.png)
 
 ## 5 Administrative Data
-### 5.3 Other
 |  Item   | Value |  Note  |
 | ----------- | ----------- | ----------- |
 | Google Firebase account  | cmyosua@gmail.com | email akun firebase |
