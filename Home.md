@@ -51,7 +51,7 @@ RAM: 512MB
 Incremental Game akan dibuat menggunakan Unity2D game engine.
 
 ### 2.4 File Format
-|      |  |    |
+| Type | Format | Note |
 | ----------- | ----------- | ----------- |
 | Assets      |   .png     |  Image used in game  |
 |  Code script  |  .cs       |  Game Script  |
@@ -59,10 +59,10 @@ Incremental Game akan dibuat menggunakan Unity2D game engine.
 
 ### 2.5	Technical Code
 2.5.1	Technical specification
-|      |  |    
+| Platform | Programming language |    
 | ----------- | ----------- |
-| Platform: | Android Mobile |
-| Programming language:      | C#  |
+| Android Mobile | C# |
+
 
 ## 3 Technical Feature
 
