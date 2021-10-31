@@ -8,11 +8,6 @@
 | 09-09-2021      | 0.0      |  Yosua  |  Initial Document  |
 | 30-09-2021   | 0.1        |  Yosua  |  Penambahan fitur : save/load in local and save/load in cloud with firebase  |
 
-
-
-
-
-
 ## 1. Introduction
 
 Incremental Game adalah sebuah casual game dimana player diharuskan mentap-tap atau menclick untuk mendapatkan coin.
@@ -43,8 +38,9 @@ RAM: 512MB
 
 | Users     | Tool |  Use  |
 | ----------- | ----------- | ----------- |
-| Prog      | Unity     |  Ver 2018.3.3f1  |
-|    |         |   |
+| Prog | Unity     |  Ver 2018.3.3f1  |
+| Prog | Java SDK | jdk_v1.8.0 and jre_v1.8.0 |
+| Prog | Firebase SDK | 8.3.0 |
 
 ### 2.3 Engines & Middleware
 
@@ -53,8 +49,8 @@ Incremental Game akan dibuat menggunakan Unity2D game engine.
 ### 2.4 File Format
 | Type | Format | Note |
 | ----------- | ----------- | ----------- |
-| Assets      |   .png     |  Image used in game  |
-|  Code script  |  .cs       |  Game Script  |
+| Assets | .png |  Image used in game  |
+| Code script | .cs |  Game Script  |
 
 
 ### 2.5	Technical Code
