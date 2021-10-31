@@ -106,7 +106,7 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 
 ### 4.2 Activity Diagram
 
-![Activity Diagram](https://user-images.githubusercontent.com/90274542/136317938-bc5c5b2d-1e3d-4632-9f61-688814cda122.png)
+![Activity Diagram](https://user-images.githubusercontent.com/90274542/139589421-1701f74c-bade-4051-942a-81141a581b45.PNG)
 
 ## 5 Administrative Data
 |  Item   | Value |  Note  |
