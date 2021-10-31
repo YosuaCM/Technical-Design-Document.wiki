@@ -113,29 +113,9 @@ Dengan menggunakan fitur auto collect coin ini player dapat melakukan idle game 
 ![Activity Diagram](https://user-images.githubusercontent.com/90274542/136317938-bc5c5b2d-1e3d-4632-9f61-688814cda122.png)
 
 ## 5 Administrative Data
-
-### 5.1 Server
-|  Item   | Value |  Note  |
-| ----------- | ----------- | ----------- |
-| Host IP      |        |    |
-|  Domain name  |         |    |
-|  Username  |         |    |
-|  Password  |         |    |
-
-### 5.2 Database
-|  Item   | Value |  Note  |
-| ----------- | ----------- | ----------- |
-| Host IP      |        |    |
-|  Domain name  |         |    |
-|  Server username  |         |    |
-|  Sserver password  |         |    |
-|  DB username  |         |    |
-|  DB password  |         |    |
-
 ### 5.3 Other
 |  Item   | Value |  Note  |
 | ----------- | ----------- | ----------- |
-| Google store account      |        |    |
-|  Apple developer id  |         |    |
-|  Username  |         |    |
-|  Password  |         |    |
+| Google Firebase account  | cmyosua@gmail.com | email akun firebase |
+| Project Number  | 761839451169 | nomor project firebase |
+| Project ID  | dilo---incremental-game-a54d5 | id project firebase |
